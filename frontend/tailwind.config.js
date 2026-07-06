@@ -1,0 +1,19 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: '#14213D',
+        secondary: '#2563EB',
+        success: '#4AD07C',
+        warning: '#F5B03C',
+        error: '#F95454',
+      },
+    },
+  },
+  plugins: [],
+}
